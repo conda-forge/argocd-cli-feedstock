@@ -1,5 +1,5 @@
 {% set name = "argocd-cli" %}
-{% set version = "3.6.4" %}
+{% set version = "3.6.6" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/argoproj/argo-cd/archive/v{{ version }}.tar.gz
-  sha256: c76a32729f112276a5a6b0b8a8a3a665bb4101a244d911e5f2eaa24394efc771
+  sha256: be31c86421cc6cd2f5c1263b9ae0608ab08c16511ed1984ee1235baf37541720
 
 build:
   skip: true  # [win]
